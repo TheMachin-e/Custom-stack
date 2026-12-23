@@ -1,0 +1,10 @@
+*.out
+*.o
+
+# executables
+mypreprocessor
+*.exe
+
+# swap files
+*.swp
+*.swo
